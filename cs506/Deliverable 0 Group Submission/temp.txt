@@ -1,0 +1,22 @@
+What is the project focus/overall goal?
+Find and analyze a relationship between admissions data for BU’s student-athletes and their performance throughout their time at BU. Look for and analyze systemic inequalities within the athletics department. 
+
+Why is this project important?
+	It has the potential to help the athletics department improve the experience of a specific demographic of students at BU. 
+
+What type of data will you collect or be analyzing?
+	Admissions data (SAT, ACT and GPA) from high school along with major and cumulative GPAs over the course of 4 years at BU. As well as this we will have a breakdown of racial and ethnic background, geographic demographics, the specific sport the athlete is playing etc. As well as data on whether or not the student is coming form an English speaking country. 
+*correlation between sport and school performance is conjunction with sport and income- sports like rowing and golf tend to have students coming from well off backgrounds/private schools.
+
+What are the potential limitations of the project?
+	The data set we have to work with doesn't come with that many predictors or outcomes (limited independent and dependent variables). We are also limited by the number of student athletes and by the data of those who quit as many of them do not have current/accurate data.
+
+What are your next steps?
+Data cleaning
+Further data collection if possible. 
+Data Analysis 
+Final Conclusions/Report
+
+Aoife Kenny, amkenny@bu.edu github: aoifekenny
+Rana Alanazi rana@bu.edu github: ranafahadh
+
